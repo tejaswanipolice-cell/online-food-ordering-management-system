@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍔 Foodie's Hub</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#cart">Cart 🛒</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Delicious Food Delivered To Your Door</h2>
+        <p>Fresh, tasty and affordable food!</p>
+        <a href="#menu" class="btn">Order Now</a>
+    </section>
+
+    <section id="menu">
+        <h2>Our Food Menu</h2>
+        <div class="food-container" id="food-list"></div>
+    </section>
+
+    <section id="cart">
+        <h2>Shopping Cart 🛒</h2>
+        <div id="cart-items"></div>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button onclick="checkout()" class="btn">
+            Place Order
+        </button>
+    </section>
+
+    <section id="checkout" class="checkout">
+        <h2>Customer Details</h2>
+
+        <form id="order-form">
+            <input type="text" id="name"
+                placeholder="Enter Your Name" required>
+
+            <input type="tel" id="phone"
+                placeholder="Enter Phone Number"
+                pattern="[0-9]{10}" required>
+
+            <textarea id="address"
+                placeholder="Enter Delivery Address"
+                required></textarea>
+
+            <button type="submit" class="btn">
+                Confirm Order
+            </button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Foodie's Hub | Online Food Ordering System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
